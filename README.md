@@ -28,6 +28,8 @@ framework, and a BS calendar for react-day-picker and shadcn/ui.
 
 ![Three shadcn calendars: a Nepali BS month, a BS month with AD days underneath, and an AD month with BS days underneath](https://raw.githubusercontent.com/sandeshthapa07/nepali-day-picker/main/docs/images/calendars.png)
 
+How and why it was built: [How I built a Nepali date picker for shadcn/ui](https://thapa-sandesh.com.np/writing/nepali-date-picker-shadcn-ui).
+
 ## Install
 
 ```sh
